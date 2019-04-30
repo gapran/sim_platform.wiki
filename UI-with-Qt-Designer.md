@@ -1,0 +1,1 @@
+An example of creating a user interface using **Qt Designer** will be explained here. 
